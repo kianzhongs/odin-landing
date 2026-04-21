@@ -6,6 +6,7 @@ body {
     display: flex;
     flex-direction: column;
     font-family: Roboto, Helvetica, sans-serif;
+    margin: 0;
 }
 
 .first {
@@ -13,7 +14,7 @@ body {
     flex-direction: column;
     background-color: #1F2937;
     color: #F9FAF8;
-    padding: 20px 200px
+    padding: 20px 200px;
 }
 
 .header {
@@ -76,4 +77,30 @@ button {
 
 img {
     border-radius: 8px;
+}
+
+.second {
+    text-align: center;
+    padding: 50px 200px;
+}
+
+.title {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.party {
+    display: flex;
+    justify-content: space-between;
+}
+
+.member {
+    width: 200px;
+}
+
+.profile-pic {
+    width: 200px;
+    border: 5px solid royalblue;
 }
