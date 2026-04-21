@@ -93,7 +93,9 @@ img {
 
 .party {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
+    /* gap: 40px; */
 }
 
 .member {
@@ -103,4 +105,27 @@ img {
 .profile-pic {
     width: 200px;
     border: 5px solid royalblue;
+}
+
+.third {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 200px;
+    background-color: #E5E7EB;
+    gap: 10px;
+}
+
+.quote {
+    font-size: 36px;
+    font-style: italic;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.quote-author {
+    align-self: flex-end;
+    font-size: 20px;
+    font-weight: 900;
 }
