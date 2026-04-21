@@ -134,7 +134,6 @@ img {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    /* align-items: stretch; */
     padding: 80px 200px;
 
 }
@@ -160,4 +159,11 @@ button.cta-button {
 
 .cta-subtext {
     font-size: 15px;
+}
+
+.footer {
+    text-align: center;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 40px 200px;
 }
